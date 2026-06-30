@@ -1,0 +1,1 @@
+export const DUPLICATE_MONGOOSE_KEY_CODE = 11000;
